@@ -384,7 +384,7 @@ const Dashbord = () => {
                         {selectedTicket &&
                           selectedTicket.comments.length > 0 && (
                             <div className="mt-4 text-xs flex-1 flex flex-col">
-                              <div className="font-semibold text-gray-700 dark:text-gray-300 mb-2 tracking-wide">
+                              <div className="font-semibold flex items-start text-gray-700 dark:text-gray-300 mb-2 tracking-wide">
                                 Comments:
                               </div>
                               <ul className="space-y-2 max-h-90 overflow-y-auto scrollbar-thin scrollbar-thumb-gray-300 scrollbar-track-gray-100 dark:scrollbar-thumb-gray-600 dark:scrollbar-track-gray-800">

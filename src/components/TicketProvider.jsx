@@ -16,7 +16,7 @@ const TicketProvider = ({ children }) => {
       setTickets(JSON.parse(storedTickets));
     }
   }, []);
-
+   
   const addTicket = (ticket) => {
     setTickets((prev) => {
       const newTicket = [...prev, ticket];
